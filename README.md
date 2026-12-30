@@ -18,12 +18,12 @@ Exploring applied AI, product development, and independent entrepreneurship.
 
 ### Selected work · 精选作品
 
-[![Gift Moment — a record player opens an interactive New Year gift](https://raw.githubusercontent.com/WYHANDSOME/new-year-gift-skill/main/docs/record1366.png)](https://github.com/WYHANDSOME/new-year-gift-skill)
+[![Gift Moment — a record player opens an interactive New Year gift](https://raw.githubusercontent.com/WYHANDSOME/new-year-gift-skill/main/docs/record1366.png?v=2027)](https://github.com/WYHANDSOME/new-year-gift-skill)
 
 #### [Gift Moment](https://github.com/WYHANDSOME/new-year-gift-skill)　·　An interactive New Year gift
 
-I wanted to give someone a website she could play through. A claw machine holds our memories, a globe traces our trips, and drawing a heart opens a letter. I packaged the seven chapters into an open-source skill so you can tell your own story.
+Gift Moment is an open-source skill for creating interactive New Year websites. It turns personal photos, music and notes into seven chapters that run on desktop and mobile.
 
-起初，我想给她做一份能亲手拆开的新年礼物。后来，我把制作过程整理成了一个开源 Skill。换上你的照片、音乐和文字，就能做出属于你们的版本。
+Gift Moment 是一款用于制作互动新年礼物网站的开源 Skill。通过 AI 对话，将照片、音乐和文字编排成七个互动章节，支持手机和电脑访问。
 
 [制作指南 · Guide](https://github.com/WYHANDSOME/new-year-gift-skill#readme)　/　[下载 · Download](https://github.com/WYHANDSOME/new-year-gift-skill/releases/latest)　/　[反馈 · Issues](https://github.com/WYHANDSOME/new-year-gift-skill/issues)

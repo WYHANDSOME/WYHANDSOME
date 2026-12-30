@@ -1,12 +1,14 @@
 [![WY. Finding real problems. Building useful products.](./assets/signals.svg)](https://github.com/WYHANDSOME)
 
-## Hi, I'm WY 👋
+## Hi, I'm WY.
 
-I'm WY, a graduate student studying **brain–computer interfaces**. I use AI to build things I'd love to use or give to someone. My first open-source gift project started with a simple idea for my girlfriend. I wanted her to be able to “catch” our memories in a claw machine.
+Master's student in Brain–Computer Interfaces at the Chinese Academy of Sciences.
 
-我是 WY，脑机接口专业的研究生。读研之余，我喜欢用 AI 把生活里的小想法做出来。给女朋友准备新年礼物时，我想，要是能把我们一起经历的小事藏进娃娃机，让她一件件抓出来，应该挺有意思。
+Exploring applied AI, product development, and independent entrepreneurship.
 
-后来我把这个礼物做成了开源模板，让更多人也能用它讲自己的故事。我也在探索独立创业，想看看一个人借助 AI，能做出什么样的产品，让别人愿意一直用下去。
+中科院脑机接口硕士在读，关注 AI 的实际应用与独立创业。
+
+探索如何借助 AI 解决真实问题，将想法转化为有价值的产品。
 
 ### What I'm exploring · 最近在做什么
 

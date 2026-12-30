@@ -1,11 +1,25 @@
-# WYHANDSOME
+[![WY. Finding real problems. Building useful products.](./assets/signals.svg)](https://github.com/WYHANDSOME)
 
-我喜欢把生活里值得记住的小事，做成可以亲手打开的网页。
+## Hi, I'm WY 👋
 
-[![Gift Moment · 2027](https://raw.githubusercontent.com/WYHANDSOME/new-year-gift-skill/main/docs/record1366.png)](https://github.com/WYHANDSOME/new-year-gift-skill)
+I'm a graduate student studying **brain–computer interfaces (BCI)**. Outside the lab, I build small products with AI and explore what it takes to run a sustainable one-person business.
 
-### [给她做了一个新年网站 ↗](https://github.com/WYHANDSOME/new-year-gift-skill)
+我是一名脑机接口专业的研究生。做产品时，我喜欢从一个问题开始问起——大家为了办成一件小事，已经想出了哪些麻烦的办法？
 
-点一下唱片，等时钟走到零点。用娃娃机抓出藏好的回忆，转动地球找回一起走过的城市。最后一封信，要亲手画一颗心才能打开。
+### What I'm exploring · 最近在做什么
 
-[**制作自己的礼物**](https://github.com/WYHANDSOME/new-year-gift-skill#readme)　·　[**下载 Skill 与示例**](https://github.com/WYHANDSOME/new-year-gift-skill/releases/latest)
+- **Product discovery** — I look for workarounds people keep returning to, from homemade spreadsheets to routines that span several apps.
+- **AI-assisted development** — I turn the parts of a project that worked well into tools other people can reuse.
+- **Independent business** — I'm learning how to reach my first customers across markets and test what they're willing to pay for.
+
+### Selected work · 精选作品
+
+[![Gift Moment — a record player opens an interactive New Year gift](https://raw.githubusercontent.com/WYHANDSOME/new-year-gift-skill/main/docs/record1366.png)](https://github.com/WYHANDSOME/new-year-gift-skill)
+
+#### [Gift Moment](https://github.com/WYHANDSOME/new-year-gift-skill)　·　An interactive New Year gift
+
+I wanted to give someone a website she could play through. A claw machine holds our memories, a globe traces our trips, and drawing a heart opens a letter. I packaged the seven chapters into an open-source skill so you can tell your own story.
+
+起初，我想给她做一份能亲手拆开的新年礼物。后来，我把制作过程整理成了一个开源 Skill。换上你的照片、音乐和文字，就能做出属于你们的版本。
+
+[制作指南 · Guide](https://github.com/WYHANDSOME/new-year-gift-skill#readme)　/　[下载 · Download](https://github.com/WYHANDSOME/new-year-gift-skill/releases/latest)　/　[反馈 · Issues](https://github.com/WYHANDSOME/new-year-gift-skill/issues)
